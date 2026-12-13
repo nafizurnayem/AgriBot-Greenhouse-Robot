@@ -1,0 +1,12 @@
+[
+  {"file": "test_samples/00_pepper_bacterial_spot.jpg", "expected_class": "Pepper,_bell___Bacterial_spot"},
+  {"file": "test_samples/01_pepper_healthy.jpg", "expected_class": "Pepper,_bell___healthy"},
+  {"file": "test_samples/02_strawberry_leaf_scorch.jpg", "expected_class": "Strawberry___Leaf_scorch"},
+  {"file": "test_samples/03_strawberry_healthy.jpg", "expected_class": "Strawberry___healthy"},
+  {"file": "test_samples/04_tomato_bacterial_spot.jpg", "expected_class": "Tomato___Bacterial_spot"},
+  {"file": "test_samples/05_tomato_early_blight.jpg", "expected_class": "Tomato___Early_blight"},
+  {"file": "test_samples/06_tomato_late_blight.jpg", "expected_class": "Tomato___Late_blight"},
+  {"file": "test_samples/07_tomato_leaf_mold.jpg", "expected_class": "Tomato___Leaf_Mold"},
+  {"file": "test_samples/08_tomato_yellow_leaf_curl_virus.jpg", "expected_class": "Tomato___Tomato_Yellow_Leaf_Curl_Virus"},
+  {"file": "test_samples/09_tomato_healthy.jpg", "expected_class": "Tomato___healthy"}
+]

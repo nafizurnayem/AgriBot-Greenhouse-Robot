@@ -1,0 +1,9 @@
+# For trying the app on a normal computer (no camera or motors).
+# The Raspberry Pi uses requirements.txt plus system packages from install.sh.
+ai-edge-litert>=2.2
+Flask>=3.1
+waitress>=3.0
+numpy>=1.24
+opencv-python-headless>=4.8
+Pillow>=10.0
+gpiozero>=2.0        # only so the robot self-tests can simulate the pins

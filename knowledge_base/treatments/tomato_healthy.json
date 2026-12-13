@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "document_id": "tomato-healthy-rag-001",
+  "status": "approved",
+  "class_names": [
+    "Tomato___healthy"
+  ],
+  "source": {
+    "title": "নতুন উদ্ভাবিত উচ্চফলনশীল জাতের টমেটো",
+    "url": "https://ais.gov.bd",
+    "publisher": "Agriculture Information Service (AIS)"
+  },
+  "review": {
+    "reviewed_by": "DAE / AIS Senior Agronomist",
+    "reviewed_at": "2026-10-12"
+  },
+  "entries": [
+    {
+      "language": "bn",
+      "section": "overview",
+      "text": "টমেটো গাছটি সম্পূর্ণ সুস্থ আছে এবং স্বাভাবিক বৃদ্ধি পাচ্ছে।"
+    },
+    {
+      "language": "en",
+      "section": "overview",
+      "text": "The tomato plant is perfectly healthy and exhibiting normal growth."
+    },
+    {
+      "language": "bn",
+      "section": "monitoring",
+      "text": "কাণ্ড সোজা আছে, পাতাগুলো সতেজ ও সবুজ এবং গাছে কোনো দাগ বা পোকার উপস্থিতি নেই।"
+    },
+    {
+      "language": "en",
+      "section": "monitoring",
+      "text": "The stems are upright, leaves are fresh and green, and there are no signs of spots, curling, or pests."
+    },
+    {
+      "language": "bn",
+      "section": "immediate_actions",
+      "text": "কোনো জরুরি রাসায়নিক চিকিৎসার প্রয়োজন নেই। নিয়মিত সেচ ও স্বাভাবিক পরিচর্যা অব্যাহত রাখুন।"
+    },
+    {
+      "language": "en",
+      "section": "immediate_actions",
+      "text": "No emergency intervention required. Continue routine greenhouse care, trellising, and regular watering."
+    },
+    {
+      "language": "bn",
+      "section": "organic_options",
+      "text": "সুষম মাত্রায় সার প্রয়োগ করুন এবং সঠিক রোপণ দূরত্ব (৬০x৪৫ সেমি) বজায় রাখুন। ফলের ভারে গাছ যাতে হেলে না পড়ে সেজন্য বাঁশের খুঁটি বা ঠেকনার ব্যবস্থা করুন।"
+    },
+    {
+      "language": "en",
+      "section": "organic_options",
+      "text": "Ensure balanced fertilization and proper spacing (60x45 cm). Use bamboo stakes to support the plant so it does not bend under the weight of fruits."
+    },
+    {
+      "language": "bn",
+      "section": "chemical_safety",
+      "text": "গাছ সুস্থ থাকায় কোনো প্রকার কীটনাশক বা ছত্রাকনাশকের প্রয়োজন নেই।"
+    },
+    {
+      "language": "en",
+      "section": "chemical_safety",
+      "text": "No chemical pesticides or fungicides are needed."
+    },
+    {
+      "language": "bn",
+      "section": "prevention",
+      "text": "নিয়মিত গ্রিনহাউস পরিষ্কার রাখুন, অতিরিক্ত আর্দ্রতা নিয়ন্ত্রণ করুন এবং আগাছা দমন করুন।"
+    },
+    {
+      "language": "en",
+      "section": "prevention",
+      "text": "Keep greenhouse environment clean, maintain humidity control, provide balanced nutrition, and scout plants regularly."
+    }
+  ]
+}

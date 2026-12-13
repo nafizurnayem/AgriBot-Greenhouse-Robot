@@ -1,0 +1,8 @@
+{
+  "enabled": false,
+  "mode": "monitor_only",
+  "allowed_actions": ["capture_again", "inspect_area", "mark_for_expert_review"],
+  "prohibited_actions": ["spray_chemical", "apply_treatment"],
+  "notes": "No actuator hardware or GPIO mapping has been supplied. The dashboard can monitor and log review requests but cannot move equipment or apply treatment."
+}
+

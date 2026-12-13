@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "document_id": "tomato-bacterial-spot-rag-001",
+  "status": "approved",
+  "class_names": [
+    "Tomato___Bacterial_spot"
+  ],
+  "source": {
+    "title": "টমেটোর রোগবালাই ও সমন্বিত বালাই ব্যবস্থাপনা",
+    "url": "https://ais.gov.bd",
+    "publisher": "Agriculture Information Service (AIS)"
+  },
+  "review": {
+    "reviewed_by": "DAE / AIS Senior Agronomist",
+    "reviewed_at": "2026-10-12"
+  },
+  "entries": [
+    {
+      "language": "bn",
+      "section": "overview",
+      "text": "টমেটোর ব্যাকটেরিয়াল স্পট (Xanthomonas spp.) একটি মারাত্মক ব্যাকটেরিয়াজনিত রোগ যা উষ্ণ ও স্যাঁতসেঁতে আবহাওয়ায় দ্রুত ছড়ায়।"
+    },
+    {
+      "language": "en",
+      "section": "overview",
+      "text": "Tomato bacterial spot (caused by Xanthomonas species) is a damaging bacterial disease that spreads rapidly under warm, wet, and humid greenhouse conditions."
+    },
+    {
+      "language": "bn",
+      "section": "monitoring",
+      "text": "পাতায় ছোট, কালচে-বাদামি জলভেজা দাগ দেখা যায় যার চারধারে হলুদ বলয় থাকে। দাগগুলো শুকিয়ে ছিদ্র হতে পারে এবং ফলে খসখসে স্ক্যাব দাগ দেখা দেয়।"
+    },
+    {
+      "language": "en",
+      "section": "monitoring",
+      "text": "Small, dark brown water-soaked circular lesions appear on leaves, often surrounded by a yellow halo. Rough, raised scabby spots appear on fruits."
+    },
+    {
+      "language": "bn",
+      "section": "immediate_actions",
+      "text": "আক্রান্ত পাতা ও ডাল সাবধানে ছিঁড়ে মাটির নিচে পুঁতে বা পুড়িয়ে ফেলুন। ভেজা পাতায় হাত বা যন্ত্রপাতি লাগানো এড়িয়ে চলুন।"
+    },
+    {
+      "language": "en",
+      "section": "immediate_actions",
+      "text": "Prune and dispose of infected leaves immediately by burying or burning. Do not touch or prune plants when the canopy foliage is wet."
+    },
+    {
+      "language": "bn",
+      "section": "organic_options",
+      "text": "গরম পানিতে বীজ শোধন করুন (৫০ ডিগ্রি সেলসিয়াসে ২৫ মিনিট)। ড্রিপ সেচ দিন যাতে গাছের পাতা সম্পূর্ণ শুকনো থাকে।"
+    },
+    {
+      "language": "en",
+      "section": "organic_options",
+      "text": "Use hot-water treated disease-free seeds (50°C for 25 minutes). Transition to drip irrigation to keep canopy leaves completely dry."
+    },
+    {
+      "language": "bn",
+      "section": "chemical_safety",
+      "text": "কপার অক্সিক্লোরাইড (যেমন- কুপ্রাভিট বা চ্যাম্পিয়ন) প্রতি লিটার পানিতে ২-৩ গ্রাম হারে মিশিয়ে স্প্রে করুন। কপার ছত্রাকনাশকের সাথে ম্যানকোজেব মেশালে কার্যকারিতা বাড়ে।"
+    },
+    {
+      "language": "en",
+      "section": "chemical_safety",
+      "text": "Spray copper bactericides such as Copper Oxychloride or Copper Hydroxide at 2-3 g/L. Combining fixed copper with Mancozeb (2 g/L) provides enhanced bacterial management."
+    },
+    {
+      "language": "bn",
+      "section": "prevention",
+      "text": "টমেটো ও মরিচের সাথে ৩-৪ বছরের ফসল পর্যায় অবলম্বন করুন। গ্রিনহাউসে বায়ু চলাচল নিশ্চিত করুন এবং ব্যবহৃত কাঁচি জীবাণুমুক্ত রাখুন।"
+    },
+    {
+      "language": "en",
+      "section": "prevention",
+      "text": "Rotate crops with non-solanaceous plants for at least 3 years, maintain good greenhouse ventilation, and sterilize pruning tools between plants."
+    }
+  ]
+}

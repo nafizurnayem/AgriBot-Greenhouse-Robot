@@ -1,0 +1,60 @@
+{
+  "_wiring": [
+    "All pin numbers are BCM GPIO numbers, not physical header pins. See WIRING.md for the physical pin map.",
+    "Left L298N (#1):  ENA=GPIO12 IN1=GPIO5  IN2=GPIO6  -> front-left motor (OUT1/OUT2); ENB=GPIO13 IN3=GPIO20 IN4=GPIO21 -> rear-left motor (OUT3/OUT4)",
+    "Right L298N (#2): ENA=GPIO18 IN1=GPIO23 IN2=GPIO24 -> front-right motor (OUT1/OUT2); ENB=GPIO19 IN3=GPIO16 IN4=GPIO26 -> rear-right motor (OUT3/OUT4)",
+    "Buzzer: GPIO17. Optional emergency stop (normally-closed switch to GND): GPIO27.",
+    "Remove the ENA/ENB jumpers on both L298N boards. Join every GND (Pi, both L298N, battery negative)."
+  ],
+  "enabled": true,
+  "driver": "dual_l298n",
+  "hardware_verified": false,
+  "emergency_stop_pin": null,
+  "max_speed": 0.6,
+  "turn_speed": 0.75,
+  "command_timeout_seconds": 0.6,
+  "operator_timeout_seconds": 3.0,
+  "drive": {
+    "pwm_frequency_hz": 1000,
+    "min_duty": 0.35,
+    "stop_mode": "coast",
+    "left_trim": 1.0,
+    "right_trim": 1.0,
+    "left_driver": {
+      "front": {"enable": 12, "forward": 5, "backward": 6, "invert": false},
+      "rear": {"enable": 13, "forward": 20, "backward": 21, "invert": true}
+    },
+    "right_driver": {
+      "front": {"enable": 18, "forward": 23, "backward": 24, "invert": true},
+      "rear": {"enable": 19, "forward": 16, "backward": 26, "invert": false}
+    }
+  },
+  "buzzer": {
+    "enabled": true,
+    "pin": 17,
+    "type": "active",
+    "active_high": true,
+    "movement_beeps": true,
+    "result_beeps": true,
+    "passive_duty": 0.5
+  },
+  "camera_pan": {
+    "enabled": false, "step_pin": null, "direction_pin": null, "enable_pin": null,
+    "enable_active_low": true, "invert_direction": false,
+    "min_steps": null, "max_steps": null,
+    "navigation_steps": null, "inspection_steps": null,
+    "jog_steps": 20
+  },
+  "navigation": {
+    "mode": "timed_stops"
+  },
+  "autopilot": {
+    "calibrated": false,
+    "require_operator": true,
+    "speed": 0.45,
+    "steering_gain": 0.35,
+    "roi_top": 0.60, "black_threshold": 65, "min_area": 100,
+    "travel_seconds": 3.0, "settle_seconds": 1.5,
+    "max_stations": 20, "max_duration_seconds": 600
+  }
+}

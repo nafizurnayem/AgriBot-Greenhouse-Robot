@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "document_id": "strawberry-healthy-rag-001",
+  "status": "approved",
+  "class_names": [
+    "Strawberry___healthy"
+  ],
+  "source": {
+    "title": "স্ট্রবেরির আধুনিক উৎপাদন কলাকৌশল",
+    "url": "https://ais.gov.bd",
+    "publisher": "Agriculture Information Service (AIS)"
+  },
+  "review": {
+    "reviewed_by": "DAE / AIS Senior Agronomist",
+    "reviewed_at": "2026-10-12"
+  },
+  "entries": [
+    {
+      "language": "bn",
+      "section": "overview",
+      "text": "স্ট্রবেরি গাছটি সুস্থ আছে এবং ফলনের জন্য উপযুক্ত অবস্থায় রয়েছে।"
+    },
+    {
+      "language": "en",
+      "section": "overview",
+      "text": "The strawberry plant is healthy and in optimal condition for fruit production."
+    },
+    {
+      "language": "bn",
+      "section": "monitoring",
+      "text": "পাতাগুলো সতেজ সবুজ। গাছে কোনো অনাকাঙ্ক্ষিত দাগ বা পোকামাকড়ের উপস্থিতি নেই।"
+    },
+    {
+      "language": "en",
+      "section": "monitoring",
+      "text": "Leaves are fresh and green with no unwanted spots or pest presence."
+    },
+    {
+      "language": "bn",
+      "section": "immediate_actions",
+      "text": "কোনো জরুরি রাসায়নিক চিকিৎসার প্রয়োজন নেই। নিয়মিত পরিমিত সেচ ও আগাছা দমন বজায় রাখুন।"
+    },
+    {
+      "language": "en",
+      "section": "immediate_actions",
+      "text": "No emergency intervention required. Maintain consistent soil moisture, remove dead runners, and monitor regularly."
+    },
+    {
+      "language": "bn",
+      "section": "organic_options",
+      "text": "মাটিতে আর্দ্রতা ধরে রাখতে পলিথিন মালচিং ব্যবহার করুন। অতিরিক্ত রানার বা লতা বের হলে তা কেটে ফেলুন, এতে ফলন বৃদ্ধি পাবে।"
+    },
+    {
+      "language": "en",
+      "section": "organic_options",
+      "text": "Use polyethylene mulch to retain soil moisture. Cut off excess runners or vines periodically to promote better flowering and fruiting."
+    },
+    {
+      "language": "bn",
+      "section": "chemical_safety",
+      "text": "কোনো প্রকার রাসায়নিক ওষুধের প্রয়োজন নেই।"
+    },
+    {
+      "language": "en",
+      "section": "chemical_safety",
+      "text": "No chemical treatments are necessary."
+    },
+    {
+      "language": "bn",
+      "section": "prevention",
+      "text": "মাটিতে অতিরিক্ত আর্দ্রতা ও জলাবদ্ধতা পরিহার করুন এবং ফল যেন মাটির সংস্পর্শে না আসে সেজন্য মালচিং বজায় রাখুন।"
+    },
+    {
+      "language": "en",
+      "section": "prevention",
+      "text": "Maintain plastic mulching so fruits and crowns stay dry and clean, and ensure drip irrigation without waterlogging."
+    }
+  ]
+}

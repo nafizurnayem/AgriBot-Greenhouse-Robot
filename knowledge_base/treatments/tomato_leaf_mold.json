@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "document_id": "tomato-leaf-mold-rag-001",
+  "status": "approved",
+  "class_names": [
+    "Tomato___Leaf_Mold"
+  ],
+  "source": {
+    "title": "টমেটোর রোগ ও প্রতিকার",
+    "url": "https://ais.gov.bd",
+    "publisher": "Agriculture Information Service (AIS)"
+  },
+  "review": {
+    "reviewed_by": "DAE / AIS Senior Agronomist",
+    "reviewed_at": "2026-10-12"
+  },
+  "entries": [
+    {
+      "language": "bn",
+      "section": "overview",
+      "text": "লিফ মোল্ড (Leaf Mold) টমেটোর একটি ছত্রাকজনিত রোগ যা মূলত স্যাঁতস্যাঁতে পরিবেশে এবং গ্রিনহাউসে বেশি দেখা যায়।"
+    },
+    {
+      "language": "en",
+      "section": "overview",
+      "text": "Leaf Mold is a fungal disease of tomatoes that thrives in highly humid environments and greenhouses."
+    },
+    {
+      "language": "bn",
+      "section": "monitoring",
+      "text": "পাতার ওপরের দিকে হালকা সবুজ বা হলুদ দাগ দেখা যায় এবং পাতার নিচের দিকে জলপাই-সবুজ রঙের ছত্রাকের আস্তরণ তৈরি হয়।"
+    },
+    {
+      "language": "en",
+      "section": "monitoring",
+      "text": "Pale green or yellow spots appear on the upper leaf surface, with olive-green velvety mold growing on the undersides."
+    },
+    {
+      "language": "bn",
+      "section": "immediate_actions",
+      "text": "গ্রিনহাউসের ভেন্টিলেশন বাড়িয়ে আর্দ্রতা ৮৫% এর নিচে নামিয়ে আনুন এবং আক্রান্ত নিচের পাতা সাবধানে ছেঁটে ফেলুন।"
+    },
+    {
+      "language": "en",
+      "section": "immediate_actions",
+      "text": "Increase greenhouse ventilation immediately to drop relative humidity below 85%, and prune off lower moldy foliage."
+    },
+    {
+      "language": "bn",
+      "section": "organic_options",
+      "text": "গাছের গোড়ার দিকের বয়স্ক পাতা ছাঁটাই করে আলো-বাতাস চলাচলের ভালো ব্যবস্থা করুন। জমিতে অতিরিক্ত আর্দ্রতা কমান।"
+    },
+    {
+      "language": "en",
+      "section": "organic_options",
+      "text": "Improve air circulation within the plant canopy by pruning the lower older leaves. Reduce excess humidity around the plants."
+    },
+    {
+      "language": "bn",
+      "section": "chemical_safety",
+      "text": "কার্বেন্ডাজিম (যেমন- ব্যাভিস্টিন) অথবা ম্যানকোজেব গ্রুপের ছত্রাকনাশক প্রতি লিটার পানিতে ২ গ্রাম হারে মিশিয়ে স্প্রে করুন।"
+    },
+    {
+      "language": "en",
+      "section": "chemical_safety",
+      "text": "Apply Carbendazim (e.g., Bavistin) or Mancozeb-based fungicides at a rate of 2g per liter of water."
+    },
+    {
+      "language": "bn",
+      "section": "prevention",
+      "text": "গাছের রোপণ দূরত্ব বজায় রাখুন, ড্রিপ সেচ দিন এবং পাতার ওপর যেন পানি জমে না থাকে সেদিকে খেয়াল রাখুন।"
+    },
+    {
+      "language": "en",
+      "section": "prevention",
+      "text": "Maintain optimal plant spacing to maximize air flow, use drip irrigation, and avoid evening watering that leaves foliage wet overnight."
+    }
+  ]
+}

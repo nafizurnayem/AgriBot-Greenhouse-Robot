@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "document_id": "pepper-bell-bacterial-spot-rag-001",
+  "status": "approved",
+  "class_names": [
+    "Pepper,_bell___Bacterial_spot"
+  ],
+  "source": {
+    "title": "ক্যাপসিকাম ও ঝাল মরিচের সমন্বিত বালাই ব্যবস্থাপনা",
+    "url": "https://ais.gov.bd",
+    "publisher": "Agriculture Information Service (AIS)"
+  },
+  "review": {
+    "reviewed_by": "DAE / AIS Senior Agronomist",
+    "reviewed_at": "2026-10-12"
+  },
+  "entries": [
+    {
+      "language": "bn",
+      "section": "overview",
+      "text": "ক্যাপসিকামের ব্যাকটেরিয়াল স্পট একটি ক্ষতিকর রোগ যা আর্দ্র ও উষ্ণ আবহাওয়ায় দ্রুত ছড়ায়।"
+    },
+    {
+      "language": "en",
+      "section": "overview",
+      "text": "Bacterial spot in bell peppers is a destructive disease that spreads rapidly in warm and humid conditions."
+    },
+    {
+      "language": "bn",
+      "section": "monitoring",
+      "text": "পাতা ও ফলে ছোট, গোলাকার, জলভেজা দাগ দেখা যায়। পরে দাগগুলো বড় হয়ে বাদামি রং ধারণ করে এবং পাতা ঝরে পড়ে।"
+    },
+    {
+      "language": "en",
+      "section": "monitoring",
+      "text": "Small, water-soaked, circular spots appear on leaves and fruits, eventually turning brown and causing leaf drop."
+    },
+    {
+      "language": "bn",
+      "section": "immediate_actions",
+      "text": "আক্রান্ত পাতা ও ডাল দ্রুত ছাঁটাই করে পুড়িয়ে ফেলুন। ভেজা অবস্থায় গাছে হাত দেওয়া বা কাজ করা বন্ধ রাখুন।"
+    },
+    {
+      "language": "en",
+      "section": "immediate_actions",
+      "text": "Immediately prune and dispose of infected leaves and shoots away from the field. Avoid handling wet plants to stop bacterial transmission."
+    },
+    {
+      "language": "bn",
+      "section": "organic_options",
+      "text": "আক্রান্ত পাতা বা গাছ তুলে সাথে সাথে ধ্বংস করতে হবে এবং জমিতে যেন পানি না জমে সেদিকে খেয়াল রাখতে হবে।"
+    },
+    {
+      "language": "en",
+      "section": "organic_options",
+      "text": "Remove and destroy infected plant parts immediately. Ensure proper field drainage to avoid waterlogging and use neem oil spray."
+    },
+    {
+      "language": "bn",
+      "section": "chemical_safety",
+      "text": "কপার অক্সিক্লোরাইড (যেমন- কুপ্রাভিট) বা কপার হাইড্রোক্সাইড প্রতি লিটার পানিতে ২-৩ গ্রাম হারে মিশিয়ে স্প্রে করতে হবে।"
+    },
+    {
+      "language": "en",
+      "section": "chemical_safety",
+      "text": "Spray copper-based fungicides like Copper Oxychloride (e.g., Cupravit) or Copper Hydroxide at 2-3g per liter of water."
+    },
+    {
+      "language": "bn",
+      "section": "prevention",
+      "text": "রোগমুক্ত প্রত্যয়িত বীজ ব্যবহার করুন, বীজ শোধন করুন এবং জমিতে পরিমিত নিষ্কাশন ও বাতাস চলাচলের ব্যবস্থা রাখুন।"
+    },
+    {
+      "language": "en",
+      "section": "prevention",
+      "text": "Use certified disease-free seeds, practice hot water seed treatment, ensure good field drainage, and maintain adequate plant spacing."
+    }
+  ]
+}

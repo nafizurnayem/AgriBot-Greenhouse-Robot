@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Agribot</title>
+<meta name="description" content="Greenhouse Agribot: drive, patrol, leaf disease checks and treatment assistant.">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#176b3a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Agribot">
+<link rel="icon" href="/static/icon-192.png">
+<link rel="apple-touch-icon" href="/static/icon-192.png">
+<link rel="stylesheet" href="/static/app/app.css?v={{ version }}">
+<script defer src="/static/app/i18n.js?v={{ version }}"></script>
+<script defer src="/static/app/app.js?v={{ version }}"></script>
+<script defer src="/static/app/motion.js?v={{ version }}"></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" aria-label="Main">
+    <a class="brand" href="#/home">
+      <img src="/static/icon-192.png" alt="" width="36" height="36">
+      <span><strong>Agribot</strong><small>Greenhouse robot</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#/home" data-route="home"><span class="i" data-icon="home"></span>Home</a>
+      <a href="#/drive" data-route="drive"><span class="i" data-icon="drive"></span>Drive &amp; camera</a>
+      <a href="#/patrol" data-route="patrol"><span class="i" data-icon="patrol"></span>Patrol</a>
+      <a href="#/leaves" data-route="leaves"><span class="i" data-icon="leaf"></span>Leaf reports</a>
+      <a href="#/assistant" data-route="assistant"><span class="i" data-icon="chat"></span>Assistant</a>
+      <a href="#/system" data-route="system"><span class="i" data-icon="gear"></span>System</a>
+    </nav>
+    <div class="sidebar-foot">
+      <a id="switcher-link" class="muted-link" target="_blank" rel="noopener">Switch project ↗</a>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <a class="brand compact" href="#/home"><img src="/static/icon-192.png" alt="" width="30" height="30"><strong>Agribot</strong></a>
+      <h1 id="view-title" class="view-title">Home</h1>
+      <div class="top-actions">
+        <button class="lang-btn" id="lang-btn" type="button" aria-label="Language: English. Switch to Bangla"><span class="lang-en">EN</span><span class="lang-bn">বাং</span></button>
+        <a class="top-link" href="/farmer" title="Open the simple farmer report" aria-label="Farmer view"><span class="i" data-icon="farmer"></span><span>Farmer<span class="top-link-more"> view</span></span></a>
+        <span class="robot-chip" id="robot-chip" role="status"><span class="dot"></span><span class="label">Connecting…</span></span>
+        <a class="icon-btn only-mobile" href="#/system" aria-label="System"><span class="i" data-icon="gear"></span></a>
+        <button class="estop" id="estop" type="button" aria-label="Emergency stop"><span class="i" data-icon="stop"></span><span>STOP</span></button>
+      </div>
+    </header>
+    <div class="banner" id="banner" role="alert" hidden></div>
+    <main id="view" class="view" tabindex="-1"></main>
+  </div>
+</div>
+
+<nav class="tabbar" aria-label="Main">
+  <a href="#/home" data-route="home"><span class="i" data-icon="home"></span>Home</a>
+  <a href="#/drive" data-route="drive"><span class="i" data-icon="drive"></span>Drive</a>
+  <a href="#/patrol" data-route="patrol"><span class="i" data-icon="patrol"></span>Patrol</a>
+  <a href="#/leaves" data-route="leaves"><span class="i" data-icon="leaf"></span>Leaves</a>
+  <a href="#/assistant" data-route="assistant"><span class="i" data-icon="chat"></span>Assistant</a>
+</nav>
+
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<noscript><p class="noscript">This app needs JavaScript. The <a href="/farmer">farm reports</a> page also works without it.</p></noscript>
+</body>
+</html>

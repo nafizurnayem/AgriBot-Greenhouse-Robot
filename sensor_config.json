@@ -1,0 +1,14 @@
+{
+  "poll_interval_seconds": 15,
+  "provider": "not_configured",
+  "dht22_gpio": 4,
+  "ads1115_address": "0x48",
+  "soil_channel": 0,
+  "ph_channel": 1,
+  "soil_dry_voltage": null,
+  "soil_wet_voltage": null,
+  "ph_slope": null,
+  "ph_intercept": null,
+  "notes": "Set provider to dht22_ads1115 only after wiring the specified sensors and calibrating soil-moisture and pH voltages. Null calibration values intentionally prevent fabricated readings."
+}
+

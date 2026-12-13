@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "document_id": "strawberry-leaf-scorch-rag-001",
+  "status": "approved",
+  "class_names": [
+    "Strawberry___Leaf_scorch"
+  ],
+  "source": {
+    "title": "স্ট্রবেরির রোগবালাই ও দমন ব্যবস্থাপনা",
+    "url": "https://ais.gov.bd",
+    "publisher": "Agriculture Information Service (AIS)"
+  },
+  "review": {
+    "reviewed_by": "DAE / AIS Senior Agronomist",
+    "reviewed_at": "2026-10-12"
+  },
+  "entries": [
+    {
+      "language": "bn",
+      "section": "overview",
+      "text": "স্ট্রবেরির লিফ স্কর্চ বা পাতা পোড়া একটি মারাত্মক ছত্রাকজনিত রোগ (Diplocarpon earlianum), যা উষ্ণ ও আর্দ্র আবহাওয়ায় পাতার ক্ষতি করে ফলন কমিয়ে দেয়।"
+    },
+    {
+      "language": "en",
+      "section": "overview",
+      "text": "Strawberry leaf scorch is a destructive fungal disease caused by Diplocarpon earlianum that damages foliage and reduces plant vigor in warm, humid weather."
+    },
+    {
+      "language": "bn",
+      "section": "monitoring",
+      "text": "পাতার ওপর ছোট ছোট অনিয়মিত বেগুনি বা লালচে-বাদামি দাগ পড়ে। ধীরে ধীরে দাগগুলো একত্রিত হয়ে পুরো পাতা ঝলসে যাওয়ার মতো দেখায় এবং শুকিয়ে যায়।"
+    },
+    {
+      "language": "en",
+      "section": "monitoring",
+      "text": "Irregular purplish to dark-brown spots develop on the upper leaf surface. The spots coalesce, making foliage appear scorched, curled, and withered."
+    },
+    {
+      "language": "bn",
+      "section": "immediate_actions",
+      "text": "রোগাক্রান্ত ও ঝলসে যাওয়া পাতা দ্রুত কেটে বাগান থেকে দূরে সরিয়ে পুড়িয়ে ফেলুন। ওভারহেড স্প্রিংকলার সেচ বন্ধ রাখুন।"
+    },
+    {
+      "language": "en",
+      "section": "immediate_actions",
+      "text": "Immediately prune heavily scorched leaves and destroy them far from the plot. Avoid overhead sprinkling to minimize canopy moisture."
+    },
+    {
+      "language": "bn",
+      "section": "organic_options",
+      "text": "গাছের গোড়ায় শুকনো খড় বা পলিথিন মালচিং ব্যবহার করে মাটির সাথে পাতার স্পর্শ রোধ করুন। কপার বেসড বা নিম তেলের স্প্রে প্রয়োগ করুন।"
+    },
+    {
+      "language": "en",
+      "section": "organic_options",
+      "text": "Apply straw or black plastic mulch to keep foliage off moist soil. Use certified organic copper formulations or neem extract spray to inhibit fungal spores."
+    },
+    {
+      "language": "bn",
+      "section": "chemical_safety",
+      "text": "আক্রমণ বেশি হলে প্রতি লিটার পানিতে ম্যানকোজেব (যেমন- ডাইথেন এম-৪৫) ২ গ্রাম অথবা প্রোপিকোনাজোল (যেমন- টিল্ট ২৫০ ইসি) ০.৫ মিলি মিশিয়ে ৭-১০ দিন পর পর স্প্রে করুন।"
+    },
+    {
+      "language": "en",
+      "section": "chemical_safety",
+      "text": "If disease pressure is high, spray Mancozeb (e.g. Dithane M-45) at 2g/L or Propiconazole (e.g. Tilt 250 EC) at 0.5 mL/L at 7 to 10 day intervals, respecting pre-harvest intervals."
+    },
+    {
+      "language": "bn",
+      "section": "prevention",
+      "text": "সুস্থ ও প্রত্যয়িত চারা রোপণ করুন, চারা রোপণের দূরত্ব সঠিক রাখুন যাতে পর্যাপ্ত বাতাস চলাচলের সুযোগ থাকে এবং ড্রিপ সেচ ব্যবহার করুন।"
+    },
+    {
+      "language": "en",
+      "section": "prevention",
+      "text": "Plant certified disease-free strawberry runners, provide adequate spacing for aeration, avoid sprinkler irrigation, and clear old runners after harvest."
+    }
+  ]
+}

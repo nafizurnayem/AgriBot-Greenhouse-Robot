@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "document_id": "tomato-early-blight-rag-001",
+  "status": "approved",
+  "class_names": [
+    "Tomato___Early_blight"
+  ],
+  "source": {
+    "title": "টমেটোর রোগ ও প্রতিকার",
+    "url": "https://ais.gov.bd",
+    "publisher": "Agriculture Information Service (AIS)"
+  },
+  "review": {
+    "reviewed_by": "DAE / AIS Senior Agronomist",
+    "reviewed_at": "2026-10-12"
+  },
+  "entries": [
+    {
+      "language": "bn",
+      "section": "overview",
+      "text": "টমেটোর আগাম ধসা (Early Blight) একটি ক্ষতিকর ছত্রাকজনিত রোগ। উচ্চ তাপমাত্রা ও বেশি আর্দ্রতায় এই রোগ দ্রুত ছড়ায়।"
+    },
+    {
+      "language": "en",
+      "section": "overview",
+      "text": "Early Blight of tomato is a destructive fungal disease that spreads rapidly in high temperature and humidity."
+    },
+    {
+      "language": "bn",
+      "section": "monitoring",
+      "text": "সাধারণত নিচের বয়স্ক পাতায় প্রথম লক্ষণ দেখা যায়। আক্রান্ত পাতার ওপর কাল বা বাদামি রঙের বৃত্তাকার দাগ পড়ে। পরে পাতা হলদে হয়ে মাটিতে ঝরে পড়ে।"
+    },
+    {
+      "language": "en",
+      "section": "monitoring",
+      "text": "Symptoms first appear on older, lower leaves as dark brown circular spots with target-like rings. The leaves eventually turn yellow and drop."
+    },
+    {
+      "language": "bn",
+      "section": "immediate_actions",
+      "text": "নিচের আক্রান্ত পাতাগুলো দ্রুত কেটে অপসারণ করুন এবং জমিতে বাতাস চলাচলের ব্যবস্থা করুন।"
+    },
+    {
+      "language": "en",
+      "section": "immediate_actions",
+      "text": "Immediately prune off infected lower foliage showing concentric target-board spots and sanitize pruning shears."
+    },
+    {
+      "language": "bn",
+      "section": "organic_options",
+      "text": "নিচের দিকের বয়স্ক ও আক্রান্ত পাতা ছিঁড়ে পুড়িয়ে ফেলতে হবে। প্রোভেক্স-২০০ বা ব্যভিস্টিন দ্বারা বীজ শোধন করে বপন করতে হবে।"
+    },
+    {
+      "language": "en",
+      "section": "organic_options",
+      "text": "Remove and destroy infected lower leaves. Treat seeds with biological seed dressers or hot water before sowing."
+    },
+    {
+      "language": "bn",
+      "section": "chemical_safety",
+      "text": "ম্যানকোজেব গ্রুপের ছত্রাকনাশক (যেমন- ডাইথেন এম-৪৫) অথবা রোভরাল প্রতি লিটার পানিতে ২ গ্রাম হারে মিশিয়ে স্প্রে করতে হবে।"
+    },
+    {
+      "language": "en",
+      "section": "chemical_safety",
+      "text": "Spray Mancozeb-based fungicides (e.g., Dithane M-45) or Iprodione (e.g., Rovral) at a rate of 2 grams per liter of water."
+    },
+    {
+      "language": "bn",
+      "section": "prevention",
+      "text": "গাছের গোড়ায় খড় দিয়ে মালচিং করুন যাতে মাটি থেকে ছত্রাকের জীবাণু পাতায় না ছড়ায়, এবং সুষম পটাশ সার ব্যবহার করুন।"
+    },
+    {
+      "language": "en",
+      "section": "prevention",
+      "text": "Mulch around plant bases to prevent soil splashing onto lower leaves, avoid overhead watering, and ensure adequate potassium nutrition."
+    }
+  ]
+}

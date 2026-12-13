@@ -1,0 +1,12 @@
+{
+  "model_file": "models/greenhouse_mobilenetv3_fp16.tflite",
+  "model_sha256": "ab5bcdce4e8681b3d16baa3e6ab5975836c062812f62b194020735224069a5dc",
+  "classes_file": "classes.txt",
+  "image_size": 224,
+  "temperature": 0.876843306718011,
+  "confidence_threshold": 0.8,
+  "smoothing_frames": 5,
+  "camera_size": [640, 480],
+  "camera_format": "RGB888",
+  "notes": "Input is RGB in the 0-255 range. Model preprocessing is embedded. The FP16 export preserves locked-test accuracy; the INT8 export was rejected because deployment macro-F1 fell to 0.8073. The 0.80 reject threshold is a conservative deployment default, not a clinically validated threshold."
+}

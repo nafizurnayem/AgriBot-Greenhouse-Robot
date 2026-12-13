@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "document_id": "tomato-yellow-leaf-curl-virus-rag-001",
+  "status": "approved",
+  "class_names": [
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus"
+  ],
+  "source": {
+    "title": "টমেটোর পাতা কোঁকড়ানো রোগ ও দমন ব্যবস্থাপনা",
+    "url": "https://ais.gov.bd",
+    "publisher": "Agriculture Information Service (AIS)"
+  },
+  "review": {
+    "reviewed_by": "DAE / AIS Senior Agronomist",
+    "reviewed_at": "2026-10-12"
+  },
+  "entries": [
+    {
+      "language": "bn",
+      "section": "overview",
+      "text": "টমেটোর পাতা কোঁকড়ানো রোগ (TYLCV) একটি মারাত্মক ভাইরাসজনিত রোগ, যা সাদা মাছি (Whitefly) পোকার মাধ্যমে সংক্রমিত ও দ্রুত বিস্তার লাভ করে।"
+    },
+    {
+      "language": "en",
+      "section": "overview",
+      "text": "Tomato Yellow Leaf Curl Virus (TYLCV) is a severe viral disease transmitted by the silverleaf whitefly (Bemisia tabaci), causing stunted growth and severe yield loss."
+    },
+    {
+      "language": "bn",
+      "section": "monitoring",
+      "text": "গাছের শীর্ষ পাতাগুলো হলুদ হয়ে উপরের দিকে বা বাটির মতো কুঁকড়ে যায়। গাছের বৃদ্ধি থেমে যায়, গিঁটগুলো খাটো হয়ে ঝোপালো আকার নেয় এবং ফুল-ফল ধরা বন্ধ হয়ে যায়।"
+    },
+    {
+      "language": "en",
+      "section": "monitoring",
+      "text": "Infected leaves cup upward, turn chlorotic (yellow) between veins, and exhibit curling. Plants become severely stunted with a bushy appearance, and flowers abort."
+    },
+    {
+      "language": "bn",
+      "section": "immediate_actions",
+      "text": "ভাইরাস আক্রান্ত গাছ দেখামাত্র তুলে পলিব্যাগে ভরে ধ্বংস বা মাটির নিচে পুঁতে ফেলুন, যাতে রোগ সুস্থ গাছে না ছড়ায়।"
+    },
+    {
+      "language": "en",
+      "section": "immediate_actions",
+      "text": "Rogue out infected plants immediately upon detection, placing them directly into sealed bags to avoid scattering whiteflies, and destroy them."
+    },
+    {
+      "language": "bn",
+      "section": "organic_options",
+      "text": "জমিতে হলুদ আঠালো ফাঁদ (Yellow Sticky Trap) প্রতি শতকে ২টি করে স্থাপন করে সাদা মাছি দমন করুন। সাবান পানি বা নিম তেলের নির্যাস (৫ মিলি/লিটার) স্প্রে করুন।"
+    },
+    {
+      "language": "en",
+      "section": "organic_options",
+      "text": "Install yellow sticky traps (about 2 per decimal / greenhouse section) to capture adult whiteflies. Spray neem oil (5 mL/L) or insecticidal soap on undersides of leaves."
+    },
+    {
+      "language": "bn",
+      "section": "chemical_safety",
+      "text": "বাহক সাদা মাছি দমনে ইমিডাক্লোপ্রিড (যেমন- এডমায়ার বা ইমিটাফ) প্রতি লিটার পানিতে ০.৫ মিলি অথবা অ্যাসিটামিপ্রিড প্রতি লিটার পানিতে ১ গ্রাম হারে ৭-১০ দিন পর পর স্প্রে করুন।"
+    },
+    {
+      "language": "en",
+      "section": "chemical_safety",
+      "text": "Control vector whiteflies by spraying systemic insecticides such as Imidacloprid (e.g., Admire) at 0.5 mL/L or Acetamiprid at 1 g/L on leaf undersides every 7 to 10 days."
+    },
+    {
+      "language": "bn",
+      "section": "prevention",
+      "text": "গ্রিনহাউসে পোকারোধক জাল (৫০-মেশ নেট) ব্যবহার করুন, বীজতলায় নেট দিয়ে চারা ঢেকে রাখুন এবং ভাইরাস সহনশীল জাত চাষ করুন।"
+    },
+    {
+      "language": "en",
+      "section": "prevention",
+      "text": "Screen greenhouse openings with 50-mesh insect netting to exclude whiteflies, raise seedlings under protective insect nets, and use TYLCV-resistant hybrids."
+    }
+  ]
+}

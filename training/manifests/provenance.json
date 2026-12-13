@@ -1,0 +1,9 @@
+{
+  "project": "Greenhouse_Disease_Thesis_2026",
+  "created_utc": "2026-10-02T08:54:44.813867+00:00",
+  "source": "PlantVillage folders bundled with the parent repository",
+  "source_path": "PlantVillage (place the dataset folder next to this repository, or pass --source-dir)",
+  "class_scope_path": "training/config/classes.txt",
+  "split_manifest_sha256": "e223a4b1934508aa7d2850f8c8b006f9bcf5444bb8985fc9c434cb5d4f2c05d3",
+  "dataset_preparation_script_sha256": "57cf489b49199ed0c46b0ac1f6b6e526d7f7d75a8b76203ae4c22178042f8380"
+}

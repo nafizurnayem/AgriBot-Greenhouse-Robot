@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "required": [
+    "document_id",
+    "status",
+    "class_names",
+    "source.title",
+    "review.reviewed_by",
+    "review.reviewed_at",
+    "entries"
+  ],
+  "allowed_status": ["draft", "approved", "retired", "template"],
+  "allowed_languages": ["en", "bn"],
+  "allowed_sections": [
+    "overview",
+    "causes",
+    "immediate_actions",
+    "prevention",
+    "organic_options",
+    "chemical_safety",
+    "monitoring"
+  ]
+}

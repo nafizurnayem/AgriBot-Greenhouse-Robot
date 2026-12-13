@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "document_id": "replace-with-stable-id",
+  "status": "template",
+  "class_names": ["Tomato___Early_blight"],
+  "source": {
+    "title": "Replace with the publication or extension document title",
+    "url": "",
+    "publisher": ""
+  },
+  "review": {
+    "reviewed_by": "",
+    "reviewed_at": ""
+  },
+  "entries": [
+    {
+      "language": "en",
+      "section": "immediate_actions",
+      "text": "Replace this template text with expert-reviewed source-grounded information."
+    },
+    {
+      "language": "bn",
+      "section": "immediate_actions",
+      "text": "বিশেষজ্ঞের যাচাই করা উৎসভিত্তিক তথ্য দিয়ে এই নমুনা লেখাটি প্রতিস্থাপন করুন।"
+    }
+  ]
+}

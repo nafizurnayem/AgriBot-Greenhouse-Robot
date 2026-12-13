@@ -1,0 +1,43 @@
+project_name: greenhouse_disease_thesis_2026
+seed: 42
+final_seeds: [42, 123, 2026]
+image_size: 224
+splits:
+  train: 0.70
+  validation: 0.10
+  calibration: 0.10
+  test: 0.10
+near_duplicate_phash_distance: 2
+balance:
+  primary: equal_probability_sampler
+  ablation: natural_sampling_with_class_weights
+augmentation:
+  horizontal_flip: true
+  rotation_factor: 0.08
+  translation_factor: 0.10
+  zoom_factor: 0.15
+  contrast_factor: 0.15
+model:
+  primary: mobilenetv3_small
+  baseline: mobilenetv2
+  dropout: 0.30
+  dense_units: 256
+  weight_decay: 0.0001
+training:
+  frozen_epochs_max: 15
+  finetune_epochs_max: 50
+  frozen_learning_rate: 0.001
+  finetune_learning_rate: 0.0001
+  unfreeze_fraction: 0.30
+  early_stopping_patience_frozen: 4
+  early_stopping_patience_finetune: 8
+  reduce_lr_patience: 3
+  monitor: val_macro_f1
+  monitor_mode: max
+kaggle:
+  per_gpu_batch_size: 32
+  expected_gpu_count: 2
+local:
+  batch_size: 32
+  oom_fallback_batch_size: 16
+

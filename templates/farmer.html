@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="refresh" content="60">
+<title>{{ t.title }} · Agribot</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#176b3a">
+<link rel="icon" href="/static/icon-192.png">
+<link rel="apple-touch-icon" href="/static/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="/static/app/app.css?v={{ version }}">
+<link rel="stylesheet" href="/static/app/farmer.css?v={{ version }}">
+<script defer src="/static/app/motion.js?v={{ version }}"></script>
+</head>
+<body class="farmer" data-lang="{{ lang }}">
+<header class="f-top">
+  <a class="brand" href="/farmer"><img src="/static/icon-192.png" alt="" width="34" height="34"><span><strong>{{ t.title }}</strong><small>Agribot</small></span></a>
+  <div class="f-top-actions">
+    <a class="lang-btn" href="/farmer?lang={{ other_lang }}{{ '&show=' ~ show if show != 'all' }}" aria-label="{{ t.lang_label }}" title="{{ t.lang_label }}"><span class="lang-en">EN</span><span class="lang-bn">বাং</span></a>
+    <a class="top-link" href="/" title="{{ t.open_app_title }}" aria-label="{{ t.open_app }}"><span class="i"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6M3 12h6M15 12h6"/></svg></span><span>{% if lang == 'bn' %}Agribot<span class="f-more"> অ্যাপ খুলুন</span>{% else %}<span class="f-more">Open </span>Agribot<span class="f-more"> App</span>{% endif %}</span></a>
+    <span class="robot-chip" title="{{ t.robot_status }}"><span class="dot {{ robot_state[0] }}"></span><span class="label">{{ robot_state[1] }}</span></span>
+  </div>
+</header>
+
+<main class="f-main">
+  {% set sick = counts.disease %}
+  {% if total == 0 %}
+  <section class="f-hero neutral">
+    <div class="f-hero-icon" aria-hidden="true">🌱</div>
+    <div><h1>{{ t.none_title }}</h1><p>{{ t.none_text }}</p></div>
+  </section>
+  {% elif sick %}
+  <section class="f-hero disease">
+    <div class="f-hero-icon" aria-hidden="true">!</div>
+    <div><h1>{{ (t.sick_one if sick == 1 else t.sick_many).format(n=sick) }}</h1><p>{{ t.sick_text }}</p></div>
+  </section>
+  {% else %}
+  <section class="f-hero healthy">
+    <div class="f-hero-icon" aria-hidden="true">✓</div>
+    <div><h1>{{ t.ok_title }}</h1><p>{{ t.ok_text }}</p></div>
+  </section>
+  {% endif %}
+
+  <nav class="f-stats" aria-label="{{ t.filter }}">
+    <a class="f-stat {{ 'on' if show == 'all' }}" href="/farmer#leaves"><strong>{{ total }}</strong><span>{{ t.checked }}</span></a>
+    <a class="f-stat disease {{ 'on' if show == 'disease' }}" href="/farmer?show=disease#leaves"><strong>{{ counts.disease }}</strong><span>{{ t.disease }}</span></a>
+    <a class="f-stat healthy {{ 'on' if show == 'healthy' }}" href="/farmer?show=healthy#leaves"><strong>{{ counts.healthy }}</strong><span>{{ t.healthy }}</span></a>
+    <a class="f-stat review {{ 'on' if show == 'review' }}" href="/farmer?show=review#leaves"><strong>{{ counts.review }}</strong><span>{{ t.retake }}</span></a>
+  </nav>
+
+  {% if attention and show == 'all' %}
+  <section class="f-section">
+    <h2>{{ t.attention }}</h2>
+    <div class="f-attention">
+      {% for row in attention %}
+      <article class="f-alert">
+        <a class="f-photo" href="/#/leaf/{{ row.id }}">{% if row.image_url %}<img src="{{ row.image_url }}" alt="{{ t.leaf_photo.format(name=row.name) }}" loading="lazy">{% else %}<span>{{ t.no_photo }}</span>{% endif %}</a>
+        <div class="f-alert-body">
+          <span class="tag disease">{{ row.kind_label }}</span>
+          <h3>{{ row.name }}</h3>
+          <p class="muted small">{% if row.place %}{{ row.place }} · {% endif %}{{ row.day }} {{ row.time }} · {{ t.sure.format(p=row.percent) }}</p>
+          {% if row.first_step %}<p class="f-step"><strong>{{ t.first_step }}</strong> {{ row.first_step }}</p>
+          {% else %}<p class="f-step"><strong>{{ t.now }}</strong> {{ t.now_text }}</p>{% endif %}
+          <div class="row">
+            <a class="btn small" href="/#/assistant/{{ row.id }}">{{ t.what_do }}</a>
+            <a class="btn small secondary" href="/#/leaf/{{ row.id }}">{{ t.full_report }}</a>
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <div class="f-pair">
+    <section class="card">
+      <h2>{{ t.latest_patrol }}</h2>
+      {% if mission %}
+      <a class="f-mission" href="/#/patrol/{{ mission.id }}">
+        <span><strong>{{ mission.when }}</strong><small>{{ t.leaves_checked.format(n=mission.inspections) }} · <b class="{{ 'bad' if mission.disease else '' }}">{{ t.possible_n.format(n=mission.disease) }}</b></small></span>
+        <span class="tag {{ 'healthy' if mission.status == 'completed_limit' else ('neutral' if mission.status in ['running', 'stopped'] else 'review') }}">{{ mission.label }}</span>
+      </a>
+      <a class="card-link" href="/missions/{{ mission.id }}">{{ t.printable }}</a>
+      {% else %}<p class="muted">{{ t.no_patrols }}</p>{% endif %}
+    </section>
+    <section class="card">
+      <h2>{{ t.greenhouse }}</h2>
+      {% if sensors.status and sensors.status != 'not_configured' %}
+      <dl class="f-env">
+        <div><dt>{{ t.air }}</dt><dd>{{ sensors.temperature_c if sensors.temperature_c is not none else '–' }}<small>°C</small></dd></div>
+        <div><dt>{{ t.humidity }}</dt><dd>{{ sensors.humidity_percent if sensors.humidity_percent is not none else '–' }}<small>%</small></dd></div>
+        <div><dt>{{ t.soil }}</dt><dd>{{ sensors.soil_moisture_percent if sensors.soil_moisture_percent is not none else '–' }}<small>%</small></dd></div>
+      </dl>
+      {% else %}<p class="muted">{{ t.no_sensors }}</p>{% endif %}
+    </section>
+  </div>
+
+  <section class="f-section" id="leaves">
+    <h2>
+      {% if show == 'all' %}{{ t.all_checks }}
+      {% elif show == 'disease' %}{{ t.disease }}
+      {% elif show == 'healthy' %}{{ t.healthy }}
+      {% else %}{{ t.retake_check }}{% endif %}
+      {% if show != 'all' %}<a class="card-link f-clear" href="/farmer#leaves">{{ t.show_all }}</a>{% endif %}
+    </h2>
+    {% for group in groups %}
+    <h3 class="f-day">{{ group.day }}</h3>
+    <div class="card f-list">
+      {% for row in group.rows %}
+      <a class="list-item" href="/#/leaf/{{ row.id }}">
+        {% if row.image_url %}<img class="thumb" src="{{ row.image_url }}" alt="" loading="lazy">{% else %}<span class="thumb f-nophoto" aria-hidden="true">🍃</span>{% endif %}
+        <span class="grow"><span class="title">{{ row.name }}</span><span class="sub"><span class="tag {{ row.kind }}">{{ row.kind_label }}</span> {{ row.time }}{% if row.place %} · {{ row.place }}{% endif %}</span></span>
+        <span class="f-chev" aria-hidden="true">›</span>
+      </a>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="card empty">{{ t.nothing }}</div>
+    {% endfor %}
+  </section>
+
+  <p class="f-note">{{ t.note }}</p>
+
+  <footer class="f-foot">
+    <a class="btn" href="/">{{ t.open_app_btn }}</a>
+    <a class="btn secondary" href="/history.csv">{{ t.download }}</a>
+    <p class="muted small">{{ t.updated.format(u=updated, n=all_time.total) }}</p>
+  </footer>
+</main>
+</body>
+</html>

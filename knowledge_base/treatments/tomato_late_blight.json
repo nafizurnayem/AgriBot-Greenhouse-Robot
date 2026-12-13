@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "document_id": "tomato-late-blight-rag-001",
+  "status": "approved",
+  "class_names": [
+    "Tomato___Late_blight"
+  ],
+  "source": {
+    "title": "টমেটোর রোগ ও প্রতিকার",
+    "url": "https://ais.gov.bd",
+    "publisher": "Agriculture Information Service (AIS)"
+  },
+  "review": {
+    "reviewed_by": "DAE / AIS Senior Agronomist",
+    "reviewed_at": "2026-10-12"
+  },
+  "entries": [
+    {
+      "language": "bn",
+      "section": "overview",
+      "text": "নাবি ধসা (Late Blight) টমেটোর সবচেয়ে মারাত্মক ছত্রাকজনিত রোগ। নিম্ন তাপমাত্রা, উচ্চ আর্দ্রতা ও কুয়াশাচ্ছন্ন আবহাওয়ায় এটি মহামারী আকার ধারণ করে।"
+    },
+    {
+      "language": "en",
+      "section": "overview",
+      "text": "Late Blight is a highly lethal fungal disease for tomatoes, causing epidemics during cold, foggy, and highly humid weather."
+    },
+    {
+      "language": "bn",
+      "section": "monitoring",
+      "text": "পাতার উপর সবুজ কালো, পানিভেজা দাগ পড়ে। আর্দ্র আবহাওয়ায় পাতার নিচে সাদা ছত্রাক জন্মে এবং ৩-৪ দিনের মধ্যে গাছ ঝলসে যায়।"
+    },
+    {
+      "language": "en",
+      "section": "monitoring",
+      "text": "Green-black water-soaked spots appear on leaves with white fungal growth underneath. Plants can scorch and collapse within 3-4 days."
+    },
+    {
+      "language": "bn",
+      "section": "immediate_actions",
+      "text": "তাত্ক্ষণিকভাবে জমিতে সেচ দেওয়া বন্ধ করুন এবং তীব্রভাবে আক্রান্ত গাছ সম্পূর্ণ তুলে ধ্বংস করে ফেলুন।"
+    },
+    {
+      "language": "en",
+      "section": "immediate_actions",
+      "text": "Immediately halt irrigation, remove severely infected plants, and dispose of infected plant tissues far from the field."
+    },
+    {
+      "language": "bn",
+      "section": "organic_options",
+      "text": "রোগের লক্ষণ দেখামাত্র জমিতে সেচ দেওয়া বন্ধ রাখুন। আক্রান্ত গাছের পরিত্যক্ত অংশ পুড়িয়ে ফেলুন এবং আলু ও টমেটো গাছ পাশাপাশি লাগাবেন না।"
+    },
+    {
+      "language": "en",
+      "section": "organic_options",
+      "text": "Stop irrigation immediately upon seeing symptoms. Burn infected plant debris and avoid planting tomatoes near potatoes."
+    },
+    {
+      "language": "bn",
+      "section": "chemical_safety",
+      "text": "মেলোডি ডিও প্রতি লিটার পানিতে ২ গ্রাম ও সিকিউর ১ গ্রাম হারে একত্রে মিশিয়ে পাতার ওপরে ও নিচে ৭ দিন পরপর স্প্রে করতে হবে।"
+    },
+    {
+      "language": "en",
+      "section": "chemical_safety",
+      "text": "Mix Melody Duo (2g/L) and Secure (1g/L) in water and spray thoroughly on upper and lower leaf surfaces every 7 days."
+    },
+    {
+      "language": "bn",
+      "section": "prevention",
+      "text": "কুয়াশাচ্ছন্ন আবহাওয়ায় আগাম প্রতিরোধী ছত্রাকনাশক স্প্রে করুন, আলু ক্ষেতের পাশে টমেটো চাষ করবেন না এবং প্রতিরোধী জাত চাষ করুন।"
+    },
+    {
+      "language": "en",
+      "section": "prevention",
+      "text": "Apply preventive fungicides during cold, foggy periods, isolate tomato beds from potato fields, and plant resistant varieties."
+    }
+  ]
+}

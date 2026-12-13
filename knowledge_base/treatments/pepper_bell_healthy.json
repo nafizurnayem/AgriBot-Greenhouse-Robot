@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "document_id": "pepper-bell-healthy-rag-001",
+  "status": "approved",
+  "class_names": [
+    "Pepper,_bell___healthy"
+  ],
+  "source": {
+    "title": "ক্যাপসিকাম | ই কৃষি",
+    "url": "https://ais.gov.bd",
+    "publisher": "Agriculture Information Service (AIS)"
+  },
+  "review": {
+    "reviewed_by": "DAE / AIS Senior Agronomist",
+    "reviewed_at": "2026-10-12"
+  },
+  "entries": [
+    {
+      "language": "bn",
+      "section": "overview",
+      "text": "গাছটি সম্পূর্ণ সুস্থ এবং স্বাভাবিকভাবে বেড়ে উঠছে। এতে কোনো রোগ বা পোকার আক্রমণ নেই।"
+    },
+    {
+      "language": "en",
+      "section": "overview",
+      "text": "The plant is perfectly healthy and growing normally without any signs of disease or pest infestation."
+    },
+    {
+      "language": "bn",
+      "section": "monitoring",
+      "text": "গাছের পাতা গাঢ় সবুজ, সতেজ এবং ফলের আকার স্বাভাবিক। কোনো দাগ বা বিবর্ণতা নেই।"
+    },
+    {
+      "language": "en",
+      "section": "monitoring",
+      "text": "Leaves are dark green and vibrant, with normal fruit development and no discoloration."
+    },
+    {
+      "language": "bn",
+      "section": "immediate_actions",
+      "text": "কোনো জরুরি রাসায়নিক চিকিৎসার প্রয়োজন নেই। নিয়মিত রুটিন মাফিক পরিচর্যা বজায় রাখুন।"
+    },
+    {
+      "language": "en",
+      "section": "immediate_actions",
+      "text": "No emergency intervention is needed. Continue routine plant care, balanced feeding, and regular irrigation."
+    },
+    {
+      "language": "bn",
+      "section": "organic_options",
+      "text": "প্রতিরোধক হিসেবে এক চামচ সাবান গুঁড়া এবং এক টেবিল চামচ নিম তেল এক লিটার পানিতে মিশিয়ে প্রতি সপ্তাহে একবার স্প্রে করতে পারেন। সুষম সার ও পরিমিত সেচ দিন।"
+    },
+    {
+      "language": "en",
+      "section": "organic_options",
+      "text": "As a preventive measure, mix one spoonful of soap powder and one tablespoon of neem oil in a liter of water and spray weekly. Maintain proper irrigation."
+    },
+    {
+      "language": "bn",
+      "section": "chemical_safety",
+      "text": "গাছ সুস্থ থাকায় কোনো রাসায়নিক কীটনাশক বা ছত্রাকনাশক প্রয়োগের প্রয়োজন নেই।"
+    },
+    {
+      "language": "en",
+      "section": "chemical_safety",
+      "text": "No chemical fungicides or pesticides are required for healthy plants."
+    },
+    {
+      "language": "bn",
+      "section": "prevention",
+      "text": "পরিমিত সেচ দিন, গাছের গোড়ায় পানি জমতে দেবেন না এবং আগাছামুক্ত রাখুন।"
+    },
+    {
+      "language": "en",
+      "section": "prevention",
+      "text": "Maintain proper irrigation without waterlogging, practice crop hygiene, and keep the greenhouse well-ventilated."
+    }
+  ]
+}

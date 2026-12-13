@@ -1,0 +1,118 @@
+{
+  "created_utc": "2026-10-02T08:54:44.813867+00:00",
+  "source_dataset": "PlantVillage",
+  "class_scope": [
+    "Pepper,_bell___Bacterial_spot",
+    "Pepper,_bell___healthy",
+    "Strawberry___Leaf_scorch",
+    "Strawberry___healthy",
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "Tomato___healthy"
+  ],
+  "seed": 42,
+  "near_duplicate_hash": "64-bit difference hash",
+  "near_duplicate_hamming_threshold": 2,
+  "copy_mode": "hardlink",
+  "source_original_files": 16976,
+  "unique_original_images": 16962,
+  "exact_duplicates_removed": 14,
+  "persisted_augmentations_excluded": 478,
+  "invalid_images_excluded": 0,
+  "near_duplicate_groups_with_multiple_images": 8,
+  "unique_counts_by_class": {
+    "Pepper,_bell___Bacterial_spot": 997,
+    "Pepper,_bell___healthy": 1478,
+    "Strawberry___Leaf_scorch": 1109,
+    "Strawberry___healthy": 456,
+    "Tomato___Bacterial_spot": 2127,
+    "Tomato___Early_blight": 1000,
+    "Tomato___Late_blight": 1901,
+    "Tomato___Leaf_Mold": 952,
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 5357,
+    "Tomato___healthy": 1585
+  },
+  "excluded_augmentations_by_class": {
+    "Pepper,_bell___Bacterial_spot": 3,
+    "Strawberry___healthy": 436,
+    "Tomato___Leaf_Mold": 39
+  },
+  "split_counts_by_class": {
+    "Pepper,_bell___Bacterial_spot": {
+      "train": 698,
+      "validation": 100,
+      "calibration": 100,
+      "test": 99
+    },
+    "Pepper,_bell___healthy": {
+      "train": 1035,
+      "validation": 148,
+      "calibration": 148,
+      "test": 147
+    },
+    "Strawberry___Leaf_scorch": {
+      "train": 777,
+      "validation": 111,
+      "calibration": 111,
+      "test": 110
+    },
+    "Strawberry___healthy": {
+      "train": 320,
+      "validation": 46,
+      "calibration": 45,
+      "test": 45
+    },
+    "Tomato___Bacterial_spot": {
+      "train": 1489,
+      "validation": 213,
+      "calibration": 213,
+      "test": 212
+    },
+    "Tomato___Early_blight": {
+      "train": 700,
+      "validation": 100,
+      "calibration": 100,
+      "test": 100
+    },
+    "Tomato___Late_blight": {
+      "train": 1331,
+      "validation": 190,
+      "calibration": 190,
+      "test": 190
+    },
+    "Tomato___Leaf_Mold": {
+      "train": 667,
+      "validation": 95,
+      "calibration": 95,
+      "test": 95
+    },
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+      "train": 3750,
+      "validation": 536,
+      "calibration": 536,
+      "test": 535
+    },
+    "Tomato___healthy": {
+      "train": 1110,
+      "validation": 159,
+      "calibration": 158,
+      "test": 158
+    }
+  },
+  "split_totals": {
+    "train": 11877,
+    "validation": 1698,
+    "calibration": 1696,
+    "test": 1691
+  },
+  "unique_class_imbalance_ratio": 11.74780701754386,
+  "balance_policy": {
+    "disk_dataset": "natural unique-original distribution",
+    "primary_training": "equal-probability class-aware sampling with on-the-fly augmentation",
+    "ablation": "natural sampling with class-weighted loss",
+    "validation_calibration_test": "natural distribution; never oversampled or augmented"
+  }
+}

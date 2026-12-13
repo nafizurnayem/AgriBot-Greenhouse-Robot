@@ -1,0 +1,372 @@
+{
+  "description": "Plain Banglish summaries of existing English source passages. Hash matching prevents reuse after source edits. These summaries are not a separate expert review. Numeric pesticide rates are intentionally omitted.",
+  "entries": [
+    {
+      "document_id": "pepper-bell-bacterial-spot-rag-001",
+      "section": "overview",
+      "source_sha256": "2a74f1aa02c839c19c0f1c44d47b34fbad4f2fe383d5e7bbb9c8026e55a5d81f",
+      "text": "Gorom ar bheja abohaway capsicum-er bacterial spot rog taratari chhoray."
+    },
+    {
+      "document_id": "pepper-bell-bacterial-spot-rag-001",
+      "section": "monitoring",
+      "source_sha256": "f419f23bdc6379136cc5c2ab5eb48293de90cbcc41d839c11323a36adbda88cf",
+      "text": "Pata ar fole chhoto bheja dag dekhte paren. Pore dag badami hoy, pata jhore jay."
+    },
+    {
+      "document_id": "pepper-bell-bacterial-spot-rag-001",
+      "section": "immediate_actions",
+      "source_sha256": "41ce33e7a64a722fc73ff0e39bcf36407e3e6144b4eed37f10db957921d7ec1a",
+      "text": "Akranto pata ar dal kete khet theke dure soran. Gach bheja thakle dhorben na."
+    },
+    {
+      "document_id": "pepper-bell-bacterial-spot-rag-001",
+      "section": "organic_options",
+      "source_sha256": "f5c56a2c744c85c52ed774b789b0c4d8003232fd3c317727fececcfb4a65d50b",
+      "text": "Akranto ongsho soriye felun, ar jeno pani jome na thake sheta dekhun. Guide-e neem oil-er kothao ache."
+    },
+    {
+      "document_id": "pepper-bell-bacterial-spot-rag-001",
+      "section": "chemical_safety",
+      "source_sha256": "b16ed442487aa5b9daa5237469f87228be096a7d752bbbaa38d9d29b580cc468",
+      "text": "Guide-e Copper Oxychloride ba Copper Hydroxide-er kotha ache. Kon oshudh ar koto poriman lagbe, age krishi bisheshogger sathe miliye nin.",
+      "english_text": "The guide lists Copper Oxychloride or Copper Hydroxide. Ask a crop expert which option suits your plant, then follow the product label. Please confirm the disease before using it."
+    },
+    {
+      "document_id": "pepper-bell-bacterial-spot-rag-001",
+      "section": "prevention",
+      "source_sha256": "635b14a0eac83d5704712cda9f1ad89a7140ee7f6ded87e3f5a946f7c2f59234",
+      "text": "Rogmukto bij nin, pani ber howar byabostha rakhun, ar gach ektu faka kore lagan."
+    },
+    {
+      "document_id": "pepper-bell-healthy-rag-001",
+      "section": "overview",
+      "source_sha256": "19c2accc3be8432297b31618117d44dde79b8ed5d6350b41d8690501c30ad4c8",
+      "text": "Shustho capsicum gache rog ba pokar lokkhon thake na, ar shabhabik bhabe bare."
+    },
+    {
+      "document_id": "pepper-bell-healthy-rag-001",
+      "section": "monitoring",
+      "source_sha256": "2f004a76c3d6ae460ae2c7f698f30bd04f7ea66ef57712527726841d63a2fc6b",
+      "text": "Pata ghash-shobuj thake, fol shabhabik bhabe bare, ar rong bodlay na."
+    },
+    {
+      "document_id": "pepper-bell-healthy-rag-001",
+      "section": "immediate_actions",
+      "source_sha256": "465f895dc1850b73e0a4a1ae6d878d53175fcc3e182a02519291edbaea45effa",
+      "text": "Joruri oshudher dorkar nei. Shabhabik jotno, shushom shar ar niyomito pani din."
+    },
+    {
+      "document_id": "pepper-bell-healthy-rag-001",
+      "section": "organic_options",
+      "source_sha256": "673010e489ad35c6994edcd5e619ba0e63540e09ba73cd61c4752c6e822a8eba",
+      "text": "Guide-e neem oil ar saban-er mishroner kotha ache. Byaboharer age proyojon ar poriman krishi bisheshogger sathe miliye nin."
+    },
+    {
+      "document_id": "pepper-bell-healthy-rag-001",
+      "section": "chemical_safety",
+      "source_sha256": "0be4d49108165af3c7997f594666835c5ee078623e4a27dd110cf12819e98539",
+      "text": "Shustho gache chemical oshudher dorkar nei."
+    },
+    {
+      "document_id": "pepper-bell-healthy-rag-001",
+      "section": "prevention",
+      "source_sha256": "cff00e729aa149e7afcd7877a85843ee9a51eb588c22676ee9427962b46729a7",
+      "text": "Pani jomte deben na. Jayga porishkar rakhun, ar greenhouse-e batash cholachol korte din."
+    },
+    {
+      "document_id": "strawberry-healthy-rag-001",
+      "section": "overview",
+      "source_sha256": "8782f0be0d09a6c23941cdfc2d1be6df6d751c1d08a113b8eb6cf37cf889a118",
+      "text": "Shustho strawberry gach bhalo bhabe fol dite pare."
+    },
+    {
+      "document_id": "strawberry-healthy-rag-001",
+      "section": "monitoring",
+      "source_sha256": "020666758dd43a280901f514da448d9142ad67b812dfa82428d59b96dc572c83",
+      "text": "Pata shobuj ar taza thake. Ojana dag ba poka thake na."
+    },
+    {
+      "document_id": "strawberry-healthy-rag-001",
+      "section": "immediate_actions",
+      "source_sha256": "bfa1f2a64b6ded9a76141b10116e887797e9b79966e3c0509c2927d0de320de5",
+      "text": "Joruri oshudher dorkar nei. Matir ardrota thik rakhun, shukno runner soran, ar niyomito dekhun."
+    },
+    {
+      "document_id": "strawberry-healthy-rag-001",
+      "section": "organic_options",
+      "source_sha256": "6ff1f333a19383ce7011c48bb1a56132931789493a264ba18a72cfeb6496a489",
+      "text": "Matir ardrota dhore rakhte plastic mulch dite paren. Baroti runner niyomito kete din."
+    },
+    {
+      "document_id": "strawberry-healthy-rag-001",
+      "section": "chemical_safety",
+      "source_sha256": "1934273c8da12570ed359c9f14c4f352260609afd75c8b7a8028638712b5df56",
+      "text": "Shustho strawberry gache chemical treatment dorkar nei."
+    },
+    {
+      "document_id": "strawberry-healthy-rag-001",
+      "section": "prevention",
+      "source_sha256": "1414de005c22b1cd61be8866e614fa3df77d32ebe308b9f5d199860729a74a85",
+      "text": "Plastic mulch diye fol ar gacher gora porishkar rakhun. Drip-e pani din, kintu pani jomte deben na."
+    },
+    {
+      "document_id": "strawberry-leaf-scorch-rag-001",
+      "section": "overview",
+      "source_sha256": "f9eddc89a757487c95616135925ca4cc47794b94b83e264e1c44fd6e1dd52892",
+      "text": "Leaf scorch chhatraker rog. Gorom ar bheja abohaway pata noshto kore, gach durbol hoy."
+    },
+    {
+      "document_id": "strawberry-leaf-scorch-rag-001",
+      "section": "monitoring",
+      "source_sha256": "430c4d488fdcaf30cedf5665ff87829a6befa896911f02d6fea858558ef6d04f",
+      "text": "Patar upor beguni ba ghaar badami dag hoy. Dag bere gele pata pora moto lage, kuchke ar shukiye jay."
+    },
+    {
+      "document_id": "strawberry-leaf-scorch-rag-001",
+      "section": "immediate_actions",
+      "source_sha256": "0099fcb2fa682c053db686e8dc3b8efc7055be4c5f989c09a866617681353465",
+      "text": "Beshi akranto pata kete khet theke dure soran. Patar upor theke pani dewa eriye cholun."
+    },
+    {
+      "document_id": "strawberry-leaf-scorch-rag-001",
+      "section": "organic_options",
+      "source_sha256": "a2ecbec3d8acab804410db1d98c3cdc1a4c560cf933545339405e8a55ba34ce7",
+      "text": "Khor ba kalo plastic mulch diye pata bheja mati theke dure rakhun. Guide-e copper ba neem-er kothao ache."
+    },
+    {
+      "document_id": "strawberry-leaf-scorch-rag-001",
+      "section": "chemical_safety",
+      "source_sha256": "d196f5b5d0e8a90e6fc83fb0dd0b8afbc563e8a72051ee4d476bb373715ec2ff",
+      "text": "Guide-e Mancozeb ba Propiconazole-er kotha ache. Oshudh, poriman ar fol tolar age opekkhar shomoy krishi bisheshogger sathe thik korun.",
+      "english_text": "The guide lists Mancozeb or Propiconazole. Ask a crop expert which option suits your plant, then follow the product label. Please confirm the disease before using it."
+    },
+    {
+      "document_id": "strawberry-leaf-scorch-rag-001",
+      "section": "prevention",
+      "source_sha256": "521e3e05fe32291c1b3814196e7c7626f115883f79a8aa5c2b948ddf25039e6a",
+      "text": "Rogmukto runner lagan. Gach faka kore rakhun, patar upor pani deben na, ar fol tolar por purono runner soran."
+    },
+    {
+      "document_id": "tomato-bacterial-spot-rag-001",
+      "section": "overview",
+      "source_sha256": "fc87fd613f027a0b214c8f1d985472570b007e3f60600c61c8892f93bb67d797",
+      "text": "Gorom ar bheja greenhouse-e tomato bacterial spot taratari chhoray."
+    },
+    {
+      "document_id": "tomato-bacterial-spot-rag-001",
+      "section": "monitoring",
+      "source_sha256": "ecd5e18a0a0a71cf05b31c382b003141e29c725d49bf6ad573e5649ee4e8186e",
+      "text": "Patay chhoto ghaar badami dag ar tar charpashe holud rong hote pare. Fole khoshkhoshe unchu dag hoy."
+    },
+    {
+      "document_id": "tomato-bacterial-spot-rag-001",
+      "section": "immediate_actions",
+      "source_sha256": "c91d094ff2302f0fb9d6dc3737c1be7442e7d967cbcd50393556cd1e13c48957",
+      "text": "Akranto pata soran. Pata bheja thakle gach dhora ba kata eriye cholun."
+    },
+    {
+      "document_id": "tomato-bacterial-spot-rag-001",
+      "section": "organic_options",
+      "source_sha256": "e8972fb41db5714ececd19f9c545abc11ea29d43f7cd60a935c95e0fa50ccf1e",
+      "text": "Rogmukto, gorom panite shodhon kora bij nin. Pata shukno rakhte drip-e pani din."
+    },
+    {
+      "document_id": "tomato-bacterial-spot-rag-001",
+      "section": "chemical_safety",
+      "source_sha256": "93670832cc74e7078f68cb92145b59a7ebcd74ea453d920cdae5225559f5c374",
+      "text": "Guide-e Copper Oxychloride ba Copper Hydroxide-er kotha ache. Nijer moto oshudh meshhaben na; age krishi bisheshogger sathe miliye nin.",
+      "english_text": "The guide lists Copper Oxychloride or Copper Hydroxide. Ask a crop expert which option suits your plant, then follow the product label. Please confirm the disease before using it."
+    },
+    {
+      "document_id": "tomato-bacterial-spot-rag-001",
+      "section": "prevention",
+      "source_sha256": "a7a914b8d00c654d6f01d4c6c989068a6abfcc448cb0c639e76e0e3e5dc66994",
+      "text": "Ekoi jaygay bar bar ekoi poribarer foshol lagaben na. Batash cholachol rakhun, ar ek gach katar por jontrapati porishkar korun."
+    },
+    {
+      "document_id": "tomato-early-blight-rag-001",
+      "section": "overview",
+      "source_sha256": "2ee174fff6a18d0741507a6e06b4d81ef3d295340cea6b3cdf1d006d0fc5829e",
+      "text": "Tomato early blight chhatraker rog. Gorom ar beshi ardrotay taratari chhoray."
+    },
+    {
+      "document_id": "tomato-early-blight-rag-001",
+      "section": "monitoring",
+      "source_sha256": "d591cbfc315571c922dbf8e53ff2c2fbf66dd2fdba18934aa75529c5dee2fa36",
+      "text": "Prothome nicher purono patay badami gol dag hoy. Pore pata holud hoye jhore porte pare."
+    },
+    {
+      "document_id": "tomato-early-blight-rag-001",
+      "section": "immediate_actions",
+      "source_sha256": "d5d665a0e2d674ea682ee2c43cc56e645ee5339e19799ab8bb992049e9193892",
+      "text": "Nicher akranto pata kete soran. Kata shesh hole kanchi porishkar korun."
+    },
+    {
+      "document_id": "tomato-early-blight-rag-001",
+      "section": "organic_options",
+      "source_sha256": "8d9e65725e6af30a7c99075a6584c0df0f805ece581f96b889f0af769fc3debb",
+      "text": "Nicher akranto pata soran. Bij bonar age shodhon korar kothao guide-e ache."
+    },
+    {
+      "document_id": "tomato-early-blight-rag-001",
+      "section": "chemical_safety",
+      "source_sha256": "2f1c35068214354cb0c81f46baac5dcae477044693f932e8cd273119b082da26",
+      "text": "Guide-e Mancozeb ba Iprodione-er kotha ache. Apnar gacher jonno konta thik, ar koto poriman lagbe, age krishi bisheshogger sathe miliye nin.",
+      "english_text": "The guide lists Mancozeb or Iprodione. Ask a crop expert which option suits your plant, then follow the product label. Please confirm the disease before using it."
+    },
+    {
+      "document_id": "tomato-early-blight-rag-001",
+      "section": "prevention",
+      "source_sha256": "2bdc256cfcd2c09edad2989d38ea460e7bc494aca3ba0be24a8d4e08d42d7939",
+      "text": "Gorar charpashe mulch din, jate mati chhite patay na lage. Patar upor pani dewa eriye cholun, ar potash-er pushti thik rakhun."
+    },
+    {
+      "document_id": "tomato-healthy-rag-001",
+      "section": "overview",
+      "source_sha256": "670637f7524a795a055c9e7bfa2616e44ee67ace88ec2ba0dc89fe3d92e08249",
+      "text": "Shustho tomato gach shabhabik bhabe bare."
+    },
+    {
+      "document_id": "tomato-healthy-rag-001",
+      "section": "monitoring",
+      "source_sha256": "35202db40b85bca34a3d43d84bea333dde8ee12b3565d7cdf9b057cb31822681",
+      "text": "Kando soja ar pata shobuj thake. Dag, pata kuchke jawa ba pokar lokkhon thake na."
+    },
+    {
+      "document_id": "tomato-healthy-rag-001",
+      "section": "immediate_actions",
+      "source_sha256": "44409af33cbf3ba2e57fe95b1ae320a4cf0563c582e28b589ffef29320cb01ae",
+      "text": "Joruri oshudher dorkar nei. Niyomito jotno, gacher support ar pani dewa chaliye jan."
+    },
+    {
+      "document_id": "tomato-healthy-rag-001",
+      "section": "organic_options",
+      "source_sha256": "bceb3efd8a639a880def10cf6a21e1c61a94f7077435fc5f04a91232cf84ac34",
+      "text": "Shushom shar din, gach faka kore lagan, ar foler bhare jeno na nuye pore shejonno khuti din."
+    },
+    {
+      "document_id": "tomato-healthy-rag-001",
+      "section": "chemical_safety",
+      "source_sha256": "734bbe930ada5909843f65df9b211f0e6ab1a5f046637e2245f97d08c2f11a5f",
+      "text": "Shustho tomato gache chemical oshudher dorkar nei."
+    },
+    {
+      "document_id": "tomato-healthy-rag-001",
+      "section": "prevention",
+      "source_sha256": "21e17fa9f7594e1f7308719100db94c1c1be10e634446c013c04c47b56a1c64c",
+      "text": "Greenhouse porishkar rakhun. Ardrota ar pushti thik rakhun, ar niyomito gach dekhun."
+    },
+    {
+      "document_id": "tomato-late-blight-rag-001",
+      "section": "overview",
+      "source_sha256": "345870b372ec871b7930024977d82842b5d03ec4b2836362a3f9e7734437bd38",
+      "text": "Thanda, kuasha ar khub bheja abohaway tomato late blight druto khoti korte pare."
+    },
+    {
+      "document_id": "tomato-late-blight-rag-001",
+      "section": "monitoring",
+      "source_sha256": "5706ac9c32c85d9728803fdb812d7f3de9d62d88de47b8892c66b03cb13aab86",
+      "text": "Patay shobuj-kalo bheja dag ar niche shada chhatrak dekha jay. Gach khub taratari noshto hote pare."
+    },
+    {
+      "document_id": "tomato-late-blight-rag-001",
+      "section": "immediate_actions",
+      "source_sha256": "2488e86d274b25fb6ccec6aae5f1f3f2a22a8541a7c82fb66fa08e2627ef2cc3",
+      "text": "Guide-e pani dewa bondho kore beshi akranto gach soranor kotha ache. Akranto ongsho khet theke dure rakhun; druto bisheshogger poramorsho nin."
+    },
+    {
+      "document_id": "tomato-late-blight-rag-001",
+      "section": "organic_options",
+      "source_sha256": "dbcb8174c935008c3f9e2806befb61a638c97febf8536b8590ac2ea943c4efa3",
+      "text": "Akranto gacher ongsho nirapode soran. Tomato alur kachhe na laganor kotha guide-e ache."
+    },
+    {
+      "document_id": "tomato-late-blight-rag-001",
+      "section": "chemical_safety",
+      "source_sha256": "6e4d1e9409e489d3d267f7345c131b72c19a428e02ff69c1a04af4242a80af2b",
+      "text": "Guide-e Melody Duo ar Secure-er kotha ache. Egulo nijer moto meshhaben na; proyojon, poriman ar byabohar krishi bisheshogger sathe thik korun.",
+      "english_text": "The guide lists Melody Duo and Secure. Ask a crop expert which option suits your plant, then follow the product label. Please confirm the disease before using it."
+    },
+    {
+      "document_id": "tomato-late-blight-rag-001",
+      "section": "prevention",
+      "source_sha256": "a7003ea4e9729577768a6255c65f88b7f998e42d9b5635a4f6cd3d52d136d140",
+      "text": "Rog-protirodhi jat lagan, ar tomato alur khet theke dure rakhun. Thanda-kuashar shomoy baroti kheyal rakhun."
+    },
+    {
+      "document_id": "tomato-leaf-mold-rag-001",
+      "section": "overview",
+      "source_sha256": "cc6f766c7628c0499cd4a7e856f2f94e5dc06c1d8ec23cf8e81001a999864bdc",
+      "text": "Beshi ardrotay tomato leaf mold hoy. Greenhouse-e ei chhatraker rog beshi hote pare."
+    },
+    {
+      "document_id": "tomato-leaf-mold-rag-001",
+      "section": "monitoring",
+      "source_sha256": "f212d72f660b06483287fdfaa36086230bc34b1565ee26d19624aaf08b7b249a",
+      "text": "Patar upore halka shobuj ba holud dag hoy. Niche jolpai-shobuj, norom chhatrak dekha jay."
+    },
+    {
+      "document_id": "tomato-leaf-mold-rag-001",
+      "section": "immediate_actions",
+      "source_sha256": "3b53351e72dcca7647a95ead2f875b6c19fa0edb74410f99e240377c8cc08fc9",
+      "text": "Greenhouse-e batash cholachol baran, ar nicher chhatrak-dhora pata soran."
+    },
+    {
+      "document_id": "tomato-leaf-mold-rag-001",
+      "section": "organic_options",
+      "source_sha256": "923f6a7394e74695b1cbd9f0c0f996d238c556dc21acc46ef0a378219848736e",
+      "text": "Nicher purono pata kete batash cholachol baran. Gacher charpasher baroti ardrota koman."
+    },
+    {
+      "document_id": "tomato-leaf-mold-rag-001",
+      "section": "chemical_safety",
+      "source_sha256": "bcbd38f74ddf9c7b1170359fae507fd92c4b3b1704f4638195ce9f9b964805cb",
+      "text": "Guide-e Carbendazim ba Mancozeb-er kotha ache. Kon oshudh ar koto poriman lagbe, age krishi bisheshogger sathe miliye nin.",
+      "english_text": "The guide lists Carbendazim or Mancozeb. Ask a crop expert which option suits your plant, then follow the product label. Please confirm the disease before using it."
+    },
+    {
+      "document_id": "tomato-leaf-mold-rag-001",
+      "section": "prevention",
+      "source_sha256": "78ce31df0a1da1bf339bde9ca213d5e9020f77f5a16bac6e0a604b245d169009",
+      "text": "Gach faka kore lagan ar drip-e pani din. Shondhay pani diye sara rat pata bheja rakhben na."
+    },
+    {
+      "document_id": "tomato-yellow-leaf-curl-virus-rag-001",
+      "section": "overview",
+      "source_sha256": "d464515afebc20ec6218c69c921ba184f2da7381dd617f17f7395fd24905d926",
+      "text": "Ei virus shada machhir maddhome chhoray. Gach chhoto theke jete pare, ar folon kome jay."
+    },
+    {
+      "document_id": "tomato-yellow-leaf-curl-virus-rag-001",
+      "section": "monitoring",
+      "source_sha256": "d1224f9e41bb3d6d4f82ae5a2cc8270e41edca7033e6b2ea1803914d1eaf33b0",
+      "text": "Pata uporer dike kuchke jay ar holud hoy. Gach chhoto ar jhop-er moto hoye jete pare."
+    },
+    {
+      "document_id": "tomato-yellow-leaf-curl-virus-rag-001",
+      "section": "immediate_actions",
+      "source_sha256": "fe68cdf97edb47a394655293c0a76161f07c5d08c4fe6e6054cfc22526c43c6d",
+      "text": "Akranto gach soranor shomoy shoja bondho bag-e rakhun, jate shada machhi chhoriye na pore."
+    },
+    {
+      "document_id": "tomato-yellow-leaf-curl-virus-rag-001",
+      "section": "organic_options",
+      "source_sha256": "425abe0e5761ef31900bd8d2c410736ea2fcf3a3035a2dc2964cfd66c7dc04b2",
+      "text": "Shada machhi dhorte holud sticky trap lagate paren. Guide-e neem oil ba insecticidal soap-er kothao ache."
+    },
+    {
+      "document_id": "tomato-yellow-leaf-curl-virus-rag-001",
+      "section": "chemical_safety",
+      "source_sha256": "c19a8ea3fa605793dec9b44f31cb3d984e066cc845ce71719b45ff14d57774d1",
+      "text": "Guide-e shada machhi domone Imidacloprid ba Acetamiprid-er kotha ache. Eta virus sharanor oshudh noy; byaboharer age krishi bisheshogger sathe kotha bolun.",
+      "english_text": "The guide lists Imidacloprid or Acetamiprid for whiteflies. Ask a crop expert which option suits your plant, then follow the product label. Please confirm the disease before using it."
+    },
+    {
+      "document_id": "tomato-yellow-leaf-curl-virus-rag-001",
+      "section": "prevention",
+      "source_sha256": "65b3767c5788d191b848b04449f46b890d32f974c5797cbf0b07344192dfda2b",
+      "text": "Greenhouse-er khola jaygay pokar net din. Net-er niche chara toiri korun, ar TYLCV-protirodhi jat nin."
+    }
+  ]
+}
